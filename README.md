@@ -2,9 +2,6 @@
 
 ## Alexander Siminski
 
-- 🔭 I’m currently working on fin-tech project for CompatibL
-- 🌱 I’m currently learning Kafka
-- 💬 Ask me about Java
 - 📫 How to reach me: https://www.linkedin.com/in/aliaksandr-siminski-469384127/
 
 <!--
