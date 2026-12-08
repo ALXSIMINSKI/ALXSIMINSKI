@@ -1,6 +1,6 @@
 <p align="center"><img src="https://i.imgur.com/A6bWGFl.gif"/></p>
 
-## Alexander Siminski
+## Aleksander Siminski
 
 - 📫 How to reach me: https://www.linkedin.com/in/aliaksandr-siminski-469384127/
 
